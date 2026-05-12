@@ -14,6 +14,9 @@ public class ProductController {
 
     @GetMapping
     public List<Product> getallProducts(){
+        System.out.println("stoppoing here");
+        System.out.println("break point testing");
+        System.out.println("double testing");
       return   service.getProducts();
     }
 
